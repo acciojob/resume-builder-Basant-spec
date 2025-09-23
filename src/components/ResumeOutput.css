@@ -1,0 +1,74 @@
+.resume-card {
+  background: white;
+  padding: 30px;
+  max-width: 800px;
+  margin: 40px auto;
+  border-radius: 8px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  font-family: 'Arial', sans-serif;
+  color: #333;
+}
+
+.header-section {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.profile-image {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-top: 10px;
+}
+
+.name {
+  font-size: 32px;
+  margin: 0;
+}
+
+.contact {
+  font-size: 14px;
+  color: #777;
+}
+
+.main-content {
+  display: flex;
+  /* if small screen, stack columns */
+  flex-wrap: wrap;
+}
+
+.column {
+  flex: 1;
+  min-width: 250px;
+  padding: 10px;
+}
+
+.left-column {
+  border-right: 1px solid #ddd;
+}
+
+.section {
+  margin-bottom: 20px;
+}
+
+.section h2 {
+  font-size: 20px;
+  border-bottom: 2px solid #007BFF;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
+
+.section ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.section li {
+  margin-bottom: 8px;
+}
+
+.proj-desc {
+  margin-left: 10px;
+  color: #555;
+}
